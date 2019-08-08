@@ -1,0 +1,1 @@
+How people in the lab talk to each other (TBD- integrate Slack?) how meetings with PI work and what to prepare for them; check-ins
