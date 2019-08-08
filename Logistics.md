@@ -1,0 +1,1 @@
+When and how long people work in the lab, policy on taking work home, what to do if you can't make your study session, where the lab is located, where we collect data, how to get into the lab
