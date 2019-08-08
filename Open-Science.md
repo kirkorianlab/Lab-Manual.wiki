@@ -1,0 +1,1 @@
+Why and how the lab deals with sharing data, code, materials, who we collaborate with, etc
